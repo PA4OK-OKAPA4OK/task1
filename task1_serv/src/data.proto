@@ -1,0 +1,9 @@
+syntax = "proto3";
+package data;
+import "google/protobuf/timestamp.proto";
+
+message SensorData {
+  int32 temperature = 1;
+  int32 humidity = 2;
+  google.protobuf.Timestamp time_ts = 3;
+}

@@ -1,0 +1,16 @@
+[package]
+name = "task1"
+version = "0.1.0"
+edition = "2024"
+build = "build.rs"
+
+[dependencies]
+prost = "0.12"
+protobuf = "3.7.2"
+rand="0.8"
+prost-types = "0.12" 
+chrono = "0.4" 
+bytes = "1.5"
+
+[build-dependencies]
+prost-build = "0.12"

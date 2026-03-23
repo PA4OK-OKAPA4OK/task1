@@ -1,0 +1,14 @@
+C:\Users\anekdot\Desktop\7-8\раст\task1\target\debug\deps\thiserror-f3408d208b009f0c.d: C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\lib.rs C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\aserror.rs C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\display.rs C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\var.rs C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\private.rs C:\Users\anekdot\Desktop\7-8\раст\task1\target\debug\build\thiserror-4ac745459029fa65\out/private.rs
+
+C:\Users\anekdot\Desktop\7-8\раст\task1\target\debug\deps\libthiserror-f3408d208b009f0c.rlib: C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\lib.rs C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\aserror.rs C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\display.rs C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\var.rs C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\private.rs C:\Users\anekdot\Desktop\7-8\раст\task1\target\debug\build\thiserror-4ac745459029fa65\out/private.rs
+
+C:\Users\anekdot\Desktop\7-8\раст\task1\target\debug\deps\libthiserror-f3408d208b009f0c.rmeta: C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\lib.rs C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\aserror.rs C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\display.rs C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\var.rs C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\private.rs C:\Users\anekdot\Desktop\7-8\раст\task1\target\debug\build\thiserror-4ac745459029fa65\out/private.rs
+
+C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\lib.rs:
+C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\aserror.rs:
+C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\display.rs:
+C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\var.rs:
+C:\Users\anekdot\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.18\src\private.rs:
+C:\Users\anekdot\Desktop\7-8\раст\task1\target\debug\build\thiserror-4ac745459029fa65\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\anekdot\\Desktop\\7-8\\раст\\task1\\target\\debug\\build\\thiserror-4ac745459029fa65\\out

@@ -1,0 +1,1 @@
+C:\Users\anekdot\Desktop\7-8\раст\task1\target\debug\task1.exe: C:\Users\anekdot\Desktop\7-8\раст\task1\build.rs C:\Users\anekdot\Desktop\7-8\раст\task1\src\main.rs C:\Users\anekdot\Desktop\7-8\раст\task1\target\debug\build\task1-a946e2d1e1f21b49\out\data.rs
